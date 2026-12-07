@@ -1,9 +1,24 @@
 // Edge
 // #ID = 29670
 
+GAME_POINTER_ADDRESS = 0x00875208
+
+function GamePointer() => dword(GAME_POINTER_ADDRESS) & 0x1FFFFFF
+
+function IntermediaryPointer() => dword(GamePointer() + 0x54) & 0x1FFFFFF
+
+function PlayerPointer() => dword(IntermediaryPointer() + 0x00) & 0x1FFFFFF
+
+function PlayerX() => dword(PlayerPointer() + 0x10)
+function PlayerY() => dword(PlayerPointer() + 0x14)
+function PlayerZ() => dword(PlayerPointer() + 0x18)
+
+function CurrentLevelFinalTime() => dword(GamePointer() + 0xac)
+function CurrentLevelRank() => dword(GamePointer() + 0xb0)
+function LevelTimer() => dword(GamePointer() + 0xa8)
+function Deaths() => dword(GamePointer() + 0xa0)
+
 function CurrentLevel() => dword(0x008e6248)
-function CurrentLevelFinalTime() => dword(0x01e9c96c)
-function CurrentLevelRank() => dword(0x01e9c970)
 
 function CompleteLevel(level) {
     return (
@@ -57,3 +72,44 @@ for index in range(1, 46) {
     leaderboard_id = leaderboard_id + 1
 }
 
+start_square = { 1: [2, 21, 1], 2: [7, 22, 1], 3: [2, 30, 4], 4: [1, 31, 2], 5: [20, 8, 1], 6: [2, 24, 2], 7: [37, 9, 1], 8: [10, 35, 2] }
+
+function OnStartSquare(level) => PlayerX() == start_square[level][0] && PlayerY() == start_square[level][1] &&
+                                 PlayerZ() == start_square[level][2]
+
+function Arriving(level) => PlayerX() == start_square[level][0] && PlayerY() == start_square[level][1] &&
+                            PlayerZ() > start_square[level][2] && prev(PlayerZ()) > PlayerZ() &&
+                            Deaths() == 0
+
+function Arrived(level) => OnStartSquare(level) && Deaths() == 0 &&
+                           (prev(PlayerZ()) > start_square[level][2] || LevelTimer() <= 1)
+
+function MoveBranches(level) {
+    counting = !Arrived(level)
+    return [counting && prev(PlayerX()) != PlayerX(),
+            counting && prev(PlayerX()) == PlayerX() && prev(PlayerY()) != PlayerY(),
+            counting && prev(PlayerX()) == PlayerX() && prev(PlayerY()) == PlayerY() &&
+                prev(PlayerZ()) != PlayerZ()]
+}
+
+function AttemptStarted() => LevelTimer() < prev(LevelTimer())
+
+move_limits = { 1: 34, 2: 73, 3: 50, 4: 117, 5: 43, 6: 114, 7: 155, 8: 161 }
+
+for level in move_limits {
+    limit = move_limits[level]
+    achievement(
+        title=format("Level {0} in {1} Moves", level, limit),
+        description=format("Complete level {0} in {1} moves or fewer (every square entered and every layer climbed or dropped counts, pushes and rides included)", level, limit),
+        points=10,
+        trigger=(
+            once(Arrived(level)) &&
+            CompleteLevel(level) &&
+            never(AttemptStarted()) &&
+            never(Arriving(level)) &&
+            never(CurrentLevel() != level) &&
+            never(tally(limit + 1, MoveBranches(level)))
+        ),
+        badge="0"
+    )
+}

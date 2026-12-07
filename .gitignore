@@ -1,0 +1,5 @@
+dump/
+scripts/
+badges/
+*.md
+!README.md
