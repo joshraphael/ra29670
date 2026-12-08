@@ -72,7 +72,7 @@ for index in range(1, 46) {
     leaderboard_id = leaderboard_id + 1
 }
 
-start_square = { 1: [2, 21, 1], 2: [7, 22, 1], 3: [2, 30, 4], 4: [1, 31, 2], 5: [20, 8, 1], 6: [2, 24, 2], 7: [37, 9, 1], 8: [10, 35, 2] }
+start_square = { 1: [2, 21, 1], 2: [7, 22, 1], 3: [2, 30, 4], 4: [1, 31, 2], 5: [20, 8, 1], 6: [2, 24, 2], 7: [37, 9, 1], 8: [10, 35, 2], 9: [6, 33, 1] }
 
 function OnStartSquare(level) => PlayerX() == start_square[level][0] && PlayerY() == start_square[level][1] &&
                                  PlayerZ() == start_square[level][2]
@@ -94,7 +94,7 @@ function MoveBranches(level) {
 
 function AttemptStarted() => LevelTimer() < prev(LevelTimer())
 
-move_limits = { 1: 34, 2: 73, 3: 50, 4: 117, 5: 43, 6: 114, 7: 155, 8: 161 }
+move_limits = { 1: 34, 2: 73, 3: 50, 4: 117, 5: 43, 6: 114, 7: 155, 8: 161, 9: 100 }
 
 for level in move_limits {
     limit = move_limits[level]
