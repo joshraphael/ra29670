@@ -44,6 +44,7 @@ class LevelData {
     srank_title = ""
     srank_points = 0
     srank_badge = ""
+    optimized_id = 0
     optimized_title = ""
     optimized_points = 0
     optimized_step_limit = 0
@@ -67,12 +68,13 @@ levels = {
         srank_title="Flawless First Impression",
         srank_points=3,
         srank_badge="0",
+        optimized_id=661336,
         optimized_title="Contact Without Detours",
         optimized_points=4,
         optimized_step_limit=40,
         optimized_badge="0",
         speedrun_leaderboard_id=164727,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181232
     ),
     2: LevelData(
         name="training",
@@ -88,12 +90,13 @@ levels = {
         srank_title="Top of the Class",
         srank_points=3,
         srank_badge="0",
+        optimized_id=661337,
         optimized_title="Drill Sergeant's Pride",
         optimized_points=4,
         optimized_step_limit=80,
         optimized_badge="0",
         speedrun_leaderboard_id=164728,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181233
     ),
     3: LevelData(
         name="playground",
@@ -109,12 +112,13 @@ levels = {
         srank_title="King of the Playground",
         srank_points=3,
         srank_badge="0",
+        optimized_id=661338,
         optimized_title="No Time for Swings",
         optimized_points=4,
         optimized_step_limit=55,
         optimized_badge="0",
         speedrun_leaderboard_id=164729,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181234
     ),
     4: LevelData(
         name="pushing stars",
@@ -130,12 +134,13 @@ levels = {
         srank_title="Superstar",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661339,
         optimized_title="Shooting Star",
         optimized_points=10,
         optimized_step_limit=130,
         optimized_badge="0",
         speedrun_leaderboard_id=164730,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181235
     ),
     5: LevelData(
         name="bump",
@@ -151,12 +156,13 @@ levels = {
         srank_title="Smooth Ride",
         srank_points=3,
         srank_badge="0",
+        optimized_id=661340,
         optimized_title="No Bumps Wasted",
         optimized_points=4,
         optimized_step_limit=50,
         optimized_badge="0",
         speedrun_leaderboard_id=164731,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181236
     ),
     6: LevelData(
         name="city rythm",
@@ -172,12 +178,13 @@ levels = {
         srank_title="Rhythm of the Streets",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661341,
         optimized_title="Rush Hour Shortcut",
         optimized_points=10,
         optimized_step_limit=120,
         optimized_badge="0",
         speedrun_leaderboard_id=164732,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181237
     ),
     7: LevelData(
         name="speedrun",
@@ -193,12 +200,13 @@ levels = {
         srank_title="Frame Perfect",
         srank_points=3,
         srank_badge="0",
+        optimized_id=661342,
         optimized_title="Shortcut Scholar",
         optimized_points=10,
         optimized_step_limit=170,
         optimized_badge="0",
         speedrun_leaderboard_id=164733,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181238
     ),
     8: LevelData(
         name="milky way",
@@ -214,12 +222,13 @@ levels = {
         srank_title="Stellar Performance",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661343,
         optimized_title="Light-Year Shortcut",
         optimized_points=10,
         optimized_step_limit=170,
         optimized_badge="0",
         speedrun_leaderboard_id=164734,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181239
     ),
     9: LevelData(
         name="8-bit",
@@ -235,12 +244,13 @@ levels = {
         srank_title="High Score",
         srank_points=3,
         srank_badge="0",
+        optimized_id=661344,
         optimized_title="Byte-Sized Route",
         optimized_points=10,
         optimized_step_limit=110,
         optimized_badge="0",
         speedrun_leaderboard_id=164735,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181240
     ),
     10: LevelData(
         name="metro",
@@ -256,12 +266,13 @@ levels = {
         srank_title="Express Line",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661345,
         optimized_title="No Transfers",
         optimized_points=10,
         optimized_step_limit=130,
         optimized_badge="0",
         speedrun_leaderboard_id=164736,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181241
     ),
     11: LevelData(
         name="mini me",
@@ -277,12 +288,13 @@ levels = {
         srank_title="Big Things, Small Packages",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661346,
         optimized_title="Tiny Footprint",
         optimized_points=4,
         optimized_step_limit=150,
         optimized_badge="0",
         speedrun_leaderboard_id=164737,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181242
     ),
     12: LevelData(
         name="vertex",
@@ -298,12 +310,13 @@ levels = {
         srank_title="Peak Geometry",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661347,
         optimized_title="Shortest Edge",
         optimized_points=10,
         optimized_step_limit=270,
         optimized_badge="0",
         speedrun_leaderboard_id=164738,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181243
     ),
     13: LevelData(
         name="equalizer",
@@ -319,12 +332,13 @@ levels = {
         srank_title="Perfectly Balanced",
         srank_points=3,
         srank_badge="0",
+        optimized_id=661348,
         optimized_title="Fine Tuning",
         optimized_points=10,
         optimized_step_limit=100,
         optimized_badge="0",
         speedrun_leaderboard_id=164739,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181244
     ),
     14: LevelData(
         name="time machine",
@@ -340,12 +354,13 @@ levels = {
         srank_title="Ahead of Its Time",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661349,
         optimized_title="Temporal Shortcut",
         optimized_points=10,
         optimized_step_limit=180,
         optimized_badge="0",
         speedrun_leaderboard_id=164740,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181245
     ),
     15: LevelData(
         name="mind the gap",
@@ -361,12 +376,13 @@ levels = {
         srank_title="Gapless",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661350,
         optimized_title="Bridging the Gap",
         optimized_points=4,
         optimized_step_limit=250,
         optimized_badge="0",
         speedrun_leaderboard_id=164741,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181246
     ),
     16: LevelData(
         name="edge code",
@@ -382,12 +398,13 @@ levels = {
         srank_title="Clean Compile",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661351,
         optimized_title="Optimized Code",
         optimized_points=10,
         optimized_step_limit=85,
         optimized_badge="0",
         speedrun_leaderboard_id=164742,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181247
     ),
     17: LevelData(
         name="edge time",
@@ -403,12 +420,13 @@ levels = {
         srank_title="Edge of Glory",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661352,
         optimized_title="Cutting Edge",
         optimized_points=10,
         optimized_step_limit=270,
         optimized_badge="0",
         speedrun_leaderboard_id=164743,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181248
     ),
     18: LevelData(
         name="chase",
@@ -424,12 +442,13 @@ levels = {
         srank_title="Never Caught",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661353,
         optimized_title="Straight-Line Pursuit",
         optimized_points=10,
         optimized_step_limit=240,
         optimized_badge="0",
         speedrun_leaderboard_id=164744,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181249
     ),
     19: LevelData(
         name="landing",
@@ -445,12 +464,13 @@ levels = {
         srank_title="Stuck the Landing",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661354,
         optimized_title="Direct Approach",
         optimized_points=10,
         optimized_step_limit=210,
         optimized_badge="0",
         speedrun_leaderboard_id=164745,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181250
     ),
     20: LevelData(
         name="chess",
@@ -466,12 +486,13 @@ levels = {
         srank_title="Grandmaster",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661355,
         optimized_title="Mate in Few",
         optimized_points=4,
         optimized_step_limit=220,
         optimized_badge="0",
         speedrun_leaderboard_id=164746,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181251
     ),
     21: LevelData(
         name="switch keep",
@@ -487,12 +508,13 @@ levels = {
         srank_title="Keeper of Switches",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661356,
         optimized_title="No Wasted Toggles",
         optimized_points=4,
         optimized_step_limit=160,
         optimized_badge="0",
         speedrun_leaderboard_id=164747,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181252
     ),
     22: LevelData(
         name="mecanic",
@@ -508,12 +530,13 @@ levels = {
         srank_title="Precision Engineering",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661357,
         optimized_title="Lean Machine",
         optimized_points=10,
         optimized_step_limit=55,
         optimized_badge="0",
         speedrun_leaderboard_id=164748,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181253
     ),
     23: LevelData(
         name="higher",
@@ -529,12 +552,13 @@ levels = {
         srank_title="Sky High",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661358,
         optimized_title="Express Elevator",
         optimized_points=10,
         optimized_step_limit=230,
         optimized_badge="0",
         speedrun_leaderboard_id=164749,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181254
     ),
     24: LevelData(
         name="squadron",
@@ -550,12 +574,13 @@ levels = {
         srank_title="Squadron Leader",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661359,
         optimized_title="Tight Formation",
         optimized_points=10,
         optimized_step_limit=220,
         optimized_badge="0",
         speedrun_leaderboard_id=164750,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181255
     ),
     25: LevelData(
         name="metronome",
@@ -571,12 +596,13 @@ levels = {
         srank_title="On Every Beat",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661360,
         optimized_title="Strict Tempo",
         optimized_points=10,
         optimized_step_limit=180,
         optimized_badge="0",
         speedrun_leaderboard_id=164751,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181256
     ),
     26: LevelData(
         name="orion",
@@ -592,12 +618,13 @@ levels = {
         srank_title="Brightest in the Sky",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661361,
         optimized_title="Hunter's Path",
         optimized_points=10,
         optimized_step_limit=330,
         optimized_badge="0",
         speedrun_leaderboard_id=164752,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181257
     ),
     27: LevelData(
         name="try again",
@@ -613,12 +640,13 @@ levels = {
         srank_title="Got It in One",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661362,
         optimized_title="No Second Tries",
         optimized_points=10,
         optimized_step_limit=200,
         optimized_badge="0",
         speedrun_leaderboard_id=164753,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181258
     ),
     28: LevelData(
         name="hypnozone",
@@ -634,12 +662,13 @@ levels = {
         srank_title="Mesmerizing",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661363,
         optimized_title="Sleepwalker's Shortcut",
         optimized_points=10,
         optimized_step_limit=240,
         optimized_badge="0",
         speedrun_leaderboard_id=164754,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181259
     ),
     29: LevelData(
         name="beat",
@@ -655,12 +684,13 @@ levels = {
         srank_title="Beat Master",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661364,
         optimized_title="Minimal Beat",
         optimized_points=10,
         optimized_step_limit=370,
         optimized_badge="0",
         speedrun_leaderboard_id=164755,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181260
     ),
     30: LevelData(
         name="star castle",
@@ -676,12 +706,13 @@ levels = {
         srank_title="Lord of the Keep",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661365,
         optimized_title="Secret Passage",
         optimized_points=10,
         optimized_step_limit=120,
         optimized_badge="0",
         speedrun_leaderboard_id=164756,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181261
     ),
     31: LevelData(
         name="sticker",
@@ -697,12 +728,13 @@ levels = {
         srank_title="Gold Star Sticker",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661366,
         optimized_title="Peel and Go",
         optimized_points=10,
         optimized_step_limit=220,
         optimized_badge="0",
         speedrun_leaderboard_id=164757,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181262
     ),
     32: LevelData(
         name="sync the wall",
@@ -718,12 +750,13 @@ levels = {
         srank_title="In Perfect Sync",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661367,
         optimized_title="Synchronized Shortcut",
         optimized_points=10,
         optimized_step_limit=240,
         optimized_badge="0",
         speedrun_leaderboard_id=164758,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181263
     ),
     33: LevelData(
         name="snap",
@@ -739,12 +772,13 @@ levels = {
         srank_title="Snap Judgment",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661368,
         optimized_title="In a Snap",
         optimized_points=10,
         optimized_step_limit=250,
         optimized_badge="0",
         speedrun_leaderboard_id=164759,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181264
     ),
     34: LevelData(
         name="braintonic",
@@ -760,12 +794,13 @@ levels = {
         srank_title="Mastermind",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661369,
         optimized_title="Big Brain Route",
         optimized_points=10,
         optimized_step_limit=320,
         optimized_badge="0",
         speedrun_leaderboard_id=164760,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181265
     ),
     35: LevelData(
         name="2nd contact",
@@ -781,12 +816,13 @@ levels = {
         srank_title="Diplomatic Success",
         srank_points=3,
         srank_badge="0",
+        optimized_id=661370,
         optimized_title="Brief Encounter",
         optimized_points=4,
         optimized_step_limit=60,
         optimized_badge="0",
         speedrun_leaderboard_id=164761,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181266
     ),
     36: LevelData(
         name="jungle fever",
@@ -802,12 +838,13 @@ levels = {
         srank_title="Apex Predator",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661371,
         optimized_title="Jungle Shortcut",
         optimized_points=10,
         optimized_step_limit=290,
         optimized_badge="0",
         speedrun_leaderboard_id=164762,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181267
     ),
     37: LevelData(
         name="speedrun 2",
@@ -823,12 +860,13 @@ levels = {
         srank_title="Lightning Quick",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661372,
         optimized_title="Route Planner",
         optimized_points=10,
         optimized_step_limit=210,
         optimized_badge="0",
         speedrun_leaderboard_id=164763,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181268
     ),
     38: LevelData(
         name="edge master",
@@ -844,12 +882,13 @@ levels = {
         srank_title="True Edge Master",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661373,
         optimized_title="Mastery of Motion",
         optimized_points=10,
         optimized_step_limit=330,
         optimized_badge="0",
         speedrun_leaderboard_id=164764,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181269
     ),
     39: LevelData(
         name="cube invaders",
@@ -865,12 +904,13 @@ levels = {
         srank_title="Space Ace",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661374,
         optimized_title="Efficient Defender",
         optimized_points=10,
         optimized_step_limit=420,
         optimized_badge="0",
         speedrun_leaderboard_id=164765,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181270
     ),
     40: LevelData(
         name="starfield",
@@ -886,12 +926,13 @@ levels = {
         srank_title="Supernova",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661375,
         optimized_title="Warp Drive",
         optimized_points=10,
         optimized_step_limit=350,
         optimized_badge="0",
         speedrun_leaderboard_id=164766,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181271
     ),
     41: LevelData(
         name="bonus",
@@ -907,12 +948,13 @@ levels = {
         srank_title="Extra Credit",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661376,
         optimized_title="Bonus Points for Brevity",
         optimized_points=10,
         optimized_step_limit=540,
         optimized_badge="0",
         speedrun_leaderboard_id=164767,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181272
     ),
     42: LevelData(
         name="extra cube",
@@ -928,12 +970,13 @@ levels = {
         srank_title="Cube Collector",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661377,
         optimized_title="Extra Lean",
         optimized_points=10,
         optimized_step_limit=390,
         optimized_badge="0",
         speedrun_leaderboard_id=164768,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181273
     ),
     43: LevelData(
         name="sliced",
@@ -949,12 +992,13 @@ levels = {
         srank_title="Clean Cut",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661378,
         optimized_title="Razor Thin Margins",
         optimized_points=4,
         optimized_step_limit=180,
         optimized_badge="0",
         speedrun_leaderboard_id=164769,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181274
     ),
     44: LevelData(
         name="peripherique",
@@ -970,12 +1014,13 @@ levels = {
         srank_title="Ring Master",
         srank_points=5,
         srank_badge="0",
+        optimized_id=661379,
         optimized_title="Inner Lane",
         optimized_points=4,
         optimized_step_limit=180,
         optimized_badge="0",
         speedrun_leaderboard_id=164770,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181275
     ),
     45: LevelData(
         name="earthquake",
@@ -991,12 +1036,13 @@ levels = {
         srank_title="Unshaken",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661380,
         optimized_title="Epicenter Express",
         optimized_points=10,
         optimized_step_limit=480,
         optimized_badge="0",
         speedrun_leaderboard_id=164771,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181276
     ),
     46: LevelData(
         name="vertigo",
@@ -1012,12 +1058,13 @@ levels = {
         srank_title="Head for Heights",
         srank_points=10,
         srank_badge="0",
+        optimized_id=661381,
         optimized_title="Dizzying Efficiency",
         optimized_points=10,
         optimized_step_limit=420,
         optimized_badge="0",
         speedrun_leaderboard_id=164772,
-        steps_leaderboard_id=0
+        steps_leaderboard_id=181277
     ),
 }
 
@@ -1081,6 +1128,7 @@ for level in levels {
             never(CurrentLevel() != level) &&
             never(tally(limit + 1, MoveBranches(level)))
         ),
+        id=data.optimized_id,
         badge=data.optimized_badge
     )
     leaderboard(
