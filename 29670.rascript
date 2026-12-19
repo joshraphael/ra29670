@@ -17,6 +17,10 @@ function CurrentLevelFinalTime() => dword(GamePointer() + 0xac)
 function CurrentLevelRank() => dword(GamePointer() + 0xb0)
 function LevelTimer() => dword(GamePointer() + 0xa8)
 function Deaths() => dword(GamePointer() + 0xa0)
+function PrismsCollected() => dword(GamePointer() + 0xc0)
+
+function LevelInfoPointer() => dword(GamePointer() + 0x0c) & 0x1FFFFFF
+function PrismTotal() => dword(LevelInfoPointer() + 0x80)
 function EdgeTime() => dword(GamePointer() + 0xa4)
 function HangLength() => dword(GamePointer() + 0x88)
 
@@ -24,8 +28,8 @@ function CurrentLevel() => dword(0x008e6248)
 
 function LevelLoaded() => dword(GamePointer() + 0xe4) != 0
 
-function ScreenState() => dword(0x00c906cc)
-function OnLevelCompleteScreen() => ScreenState() == 0x0d
+function MusicTrack() => dword(0x00c906cc)
+function OnLevelCompleteScreen() => MusicTrack() == 0x0d
 
 function CompleteLevel(level) {
     return (
@@ -1179,8 +1183,11 @@ for level in levels {
 
 rich_presence_conditional_display(
     LevelLoaded() || OnLevelCompleteScreen(),
-    "Playing level {0}: {1}",
+    "Playing level {0}: {1} • {2}/{3} prisms collected • {4} deaths",
     rich_presence_value("Number", CurrentLevel()),
-    rich_presence_lookup("LevelName", CurrentLevel(), level_names)
+    rich_presence_lookup("LevelName", CurrentLevel(), level_names),
+    rich_presence_value("Number", PrismsCollected()),
+    rich_presence_value("Number", PrismTotal()),
+    rich_presence_value("Number", Deaths())
 )
 rich_presence_display("In the menus")
