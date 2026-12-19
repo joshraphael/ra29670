@@ -17,6 +17,8 @@ function CurrentLevelFinalTime() => dword(GamePointer() + 0xac)
 function CurrentLevelRank() => dword(GamePointer() + 0xb0)
 function LevelTimer() => dword(GamePointer() + 0xa8)
 function Deaths() => dword(GamePointer() + 0xa0)
+function EdgeTime() => dword(GamePointer() + 0xa4)
+function HangLength() => dword(GamePointer() + 0x88)
 
 function CurrentLevel() => dword(0x008e6248)
 
@@ -1157,6 +1159,18 @@ for level in levels {
         id=data.steps_leaderboard_id
     )
 }
+
+leaderboard(
+    title="Longest Hang",
+    description="Hang on the edge of a block for as long as possible in a single hang, on any level",
+    start=LevelLoaded() && EdgeTime() > prev(EdgeTime()),
+    cancel=always_false(),
+    submit=always_true(),
+    value=(HangLength() * 100) / 22,
+    format="MILLISECS",
+    lower_is_better=false,
+    id=181495
+)
 
 level_names = {}
 for level in levels {
